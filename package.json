@@ -1,7 +1,7 @@
 {
   "name": "@speechify/openclaw-speech",
-  "version": "0.2.0",
-  "description": "Speechify text-to-speech provider for OpenClaw: MP3 replies, Ogg Opus voice notes, PCM telephony, streamed synthesis.",
+  "version": "0.2.1",
+  "description": "No longer maintained. Speechify text-to-speech provider for OpenClaw: MP3 replies, Ogg Opus voice notes, PCM telephony, streamed synthesis.",
   "license": "MIT",
   "repository": {
     "type": "git",

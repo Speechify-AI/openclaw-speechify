@@ -8,7 +8,7 @@
     "onStartup": false
   },
   "name": "Speechify",
-  "description": "Speechify text-to-speech with streaming, voice notes, and telephony output.",
+  "description": "No longer maintained. Speechify text-to-speech with streaming, voice notes, and telephony output.",
   "setup": {
     "providers": [
       {

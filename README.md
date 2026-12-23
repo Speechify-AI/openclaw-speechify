@@ -1,5 +1,11 @@
 # Speechify for OpenClaw
 
+> **No longer maintained.** Version 0.2.1 is the last release: it adds this
+> notice and changes no code. Installed copies keep working for now, but there
+> will be no more fixes or updates, so a future OpenClaw or Speechify API change
+> may break the plugin. For new projects, call the
+> [Speechify API](https://docs.speechify.ai) directly.
+
 Give [OpenClaw](https://openclaw.ai) a Speechify voice.
 
 This plugin adds Speechify as a text-to-speech provider. Once it is on,
